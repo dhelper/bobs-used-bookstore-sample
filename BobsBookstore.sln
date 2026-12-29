@@ -13,6 +13,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bookstore.Cdk", "app\Bookst
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bookstore.Domain.Tests", "app\Bookstore.Domain.Tests\Bookstore.Domain.Tests.csproj", "{0F4F39ED-AC37-4AC5-914F-7843FB522084}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bookstore.Data.Tests", "app\Bookstore.Data.Tests\Bookstore.Data.Tests.csproj", "{2208A10E-8241-4F10-99C9-E83E42E60407}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -61,6 +63,14 @@ Global
 		{0F4F39ED-AC37-4AC5-914F-7843FB522084}.Release|Any CPU.Build.0 = Release|Any CPU
 		{0F4F39ED-AC37-4AC5-914F-7843FB522084}.Release|x86.ActiveCfg = Release|Any CPU
 		{0F4F39ED-AC37-4AC5-914F-7843FB522084}.Release|x86.Build.0 = Release|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Debug|x86.Build.0 = Debug|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Release|x86.ActiveCfg = Release|Any CPU
+		{2208A10E-8241-4F10-99C9-E83E42E60407}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
