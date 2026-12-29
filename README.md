@@ -88,6 +88,23 @@ To connect the application to an existing Amazon RDS database using AWS Secrets 
    - Give the secret a name (this will be your `dbsecretsname` value)
    - Complete the creation process
 
+## Build and test
+
+The SDK version comes from `global.json`: 10.0.100, with `rollForward` set to `latestFeature`.
+
+```
+dotnet build BobsBookstore.sln
+dotnet test BobsBookstore.sln
+```
+
+On Linux, if `libicu` is missing, set `DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1` before running the commands.
+
+Test projects:
+- `Bookstore.Domain.Tests`
+- `Bookstore.Data.Tests`, which uses EF Core SQLite in memory
+
+The GitHub Actions workflow `.github/workflows/build-and-test.yml` builds and tests on every pull request to `main`.
+
 ## Deployment
 
 You can run and debug the web application from the repository codebase without needing to create any AWS resources or deploy the application. Optionally, you can also run the web application locally, in a state representing the in-progress lift and shift operation, where a small number of AWS services are used to provide application features such as:
