@@ -1,0 +1,27 @@
+name: Build and Test
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        global-json-file: global.json
+
+    - name: Restore
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build BobsBookstore.sln --no-restore -c Release
+
+    - name: Test
+      run: dotnet test BobsBookstore.sln --no-build -c Release
